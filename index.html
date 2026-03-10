@@ -1,0 +1,214 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Campus Gallery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#020617,#0f172a,#1e293b);
+color:white;
+}
+
+/* HERO SECTIONS */
+
+.hero{
+height:90vh;
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:60px;
+margin:0;
+letter-spacing:3px;
+}
+
+.hero p{
+margin-top:10px;
+color:#d1d5db;
+}
+
+/* GALLERY GRID */
+
+.gallery{
+padding:60px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+/* PHOTO CARDS */
+
+.photo{
+background:rgba(255,255,255,0.05);
+border-radius:14px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.6);
+transition:0.35s;
+}
+
+.photo:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 20px 40px rgba(0,0,0,0.9);
+}
+
+.photo img{
+width:100%;
+height:220px;
+object-fit:cover;
+transition:0.4s;
+}
+
+.photo:hover img{
+transform:scale(1.12);
+}
+
+/* WIDE SIDEWAYS PHOTOS */
+
+.wide-section{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+padding:60px;
+}
+
+.wide-photo{
+height:420px;
+border-radius:14px;
+overflow:hidden;
+box-shadow:0 15px 35px rgba(0,0,0,0.7);
+}
+
+.wide-photo img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:0.5s;
+}
+
+.wide-photo:hover img{
+transform:scale(1.08);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+border-top:1px solid #1f2937;
+color:#9ca3af;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO PHOTO 1 -->
+<section class="hero" style="background-image:url('p1.jpeg')">
+<div class="hero-content">
+<h1>My Campus Gallery</h1>
+<p>Moments and Memories from College Life</p>
+</div>
+</section>
+
+<!-- GALLERY PART 1 -->
+<section class="gallery">
+<div class="photo"><img src="p2.jpeg"></div>
+<div class="photo"><img src="p3.jpeg"></div>
+<div class="photo"><img src="p4.jpeg"></div>
+<div class="photo"><img src="p5.jpeg"></div>
+<div class="photo"><img src="p6.jpeg"></div>
+</section>
+
+<!-- HERO PHOTO 7 -->
+<section class="hero" style="background-image:url('p7.jpeg')">
+<div class="hero-content">
+<h1>Campus Life</h1>
+<p>Energy, Creativity and Innovation</p>
+</div>
+</section>
+
+<!-- GALLERY PART 2 -->
+<section class="gallery">
+<div class="photo"><img src="p8.jpeg"></div>
+<div class="photo"><img src="p9.jpeg"></div>
+<div class="photo"><img src="p10.jpeg"></div>
+<div class="photo"><img src="p11.jpeg"></div>
+<div class="photo"><img src="p12.jpeg"></div>
+</section>
+
+<!-- WIDE SIDEWAYS PHOTOS (13 & 14) -->
+<section class="wide-section">
+
+<div class="wide-photo">
+<img src="p14.jpeg">
+</div>
+
+<div class="wide-photo">
+<img src="p17.jpeg">
+</div>
+
+</section>
+
+<!-- HERO PHOTO 16 -->
+<section class="hero" style="background-image:url('p16.jpeg')">
+<div class="hero-content">
+<h1>Innovation in Action</h1>
+<p>Where Ideas Become Reality</p>
+</div>
+</section>
+
+<!-- GALLERY PART 3 -->
+<section class="gallery">
+<div class="photo"><img src="p15.jpeg"></div>
+<div class="photo"><img src="p18.jpeg"></div>
+<div class="photo"><img src="p19.jpeg"></div>
+<div class="photo"><img src="p20.jpeg"></div>
+<div class="photo"><img src="p21.jpeg"></div>
+</section>
+
+<!-- FINAL HERO PHOTO -->
+<section class="hero" style="background-image:url('p22.jpeg')">
+<div class="hero-content">
+<h1>End of the Journey</h1>
+<p>Memories That Stay Forever</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Campus Memories</p>
+</footer>
+
+</body>
+</html>
+```
